@@ -1,5 +1,4 @@
 # Compiled output (root-level PDFs, keeping PDF figures in subfolders)
-/thesis/*.pdf
 *.dvi
 *.ps
 

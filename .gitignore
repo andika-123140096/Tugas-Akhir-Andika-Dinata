@@ -1,0 +1,86 @@
+# Compiled output (root-level PDFs, keeping PDF figures in subfolders)
+/thesis/*.pdf
+*.dvi
+*.ps
+
+# Core LaTeX auxiliary files
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+.*.lb
+
+# Custom lists (equations, listings, etc.)
+*.equ
+*.lol
+
+# Bibliography (BibTeX / Biber)
+*.bbl
+*.bcf
+*.blg
+*-blx.aux
+*-blx.bib
+*.run.xml
+
+# Build tools (latexmk, arara, etc.)
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.synctex.gz
+*.synctex.gz(busy)
+*.pdfsync
+*.xdv
+
+# Index & Glossary
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.glsdefs
+*.idx
+*.ilg
+*.ind
+*.ist
+*.lhm
+*.nlo
+*.nls
+
+# Hyperref / Beamer / Packages
+*.brf
+*.nav
+*.snm
+*.vrb
+*.thm
+*.tdo
+*.xdy
+*.mw
+*.loa
+*.soc
+*.bak
+*.sav
+
+# Minted / PythonTeX / TikZ externalize
+_minted*/
+*.pyg
+*.dpth
+*.md5
+*.auxlock
+
+# Common build directories
+build/
+out/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
